@@ -287,6 +287,11 @@ export default {
         title: '已保存',
         icon: 'none'
       })
+      setTimeout(() => {
+        uni.redirectTo({
+          url: '/pages/mood-home/index'
+        })
+      }, 450)
     }
   }
 }
