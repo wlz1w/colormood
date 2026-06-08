@@ -78,7 +78,7 @@ export default {
     nextStep() {
       uni.setStorageSync('eventToColorAnswers', this.answers)
       uni.navigateTo({
-        url: '/pages/color-reading/color-to-event'
+        url: '/pages/color-reading/ready'
       })
     }
   }
